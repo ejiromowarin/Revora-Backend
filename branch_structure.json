@@ -1,0 +1,24 @@
+{
+  "default_branch": "master",
+  "branches": [
+    "fix/1027-user-failure-handling-regression",
+    "fix/1060-social-anti-enumeration-regression",
+    "fix/issue-1027-add-regression-coverage-for-user-failure-r2",
+    "master",
+    "origin"
+  ],
+  "parent": {
+    "fix/1027-user-failure-handling-regression": "master",
+    "fix/1060-social-anti-enumeration-regression": "master",
+    "fix/issue-1027-add-regression-coverage-for-user-failure-r2": "master",
+    "master": null,
+    "origin": "master"
+  },
+  "order": [
+    "master",
+    "fix/1027-user-failure-handling-regression",
+    "fix/1060-social-anti-enumeration-regression",
+    "fix/issue-1027-add-regression-coverage-for-user-failure-r2",
+    "origin"
+  ]
+}
